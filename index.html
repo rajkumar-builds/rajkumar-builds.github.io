@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rajkumar | Portfolio</title>
+    <style>
+        :root {
+            --primary: #2563eb;
+            --dark: #0f172a;
+            --light: #f8fafc;
+            --gray: #64748b;
+        }
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            background-color: var(--light);
+            color: var(--dark);
+            line-height: 1.6;
+        }
+        header {
+            background: linear-gradient(135deg, #0f172a, #1e293b);
+            color: white;
+            text-align: center;
+            padding: 4rem 1rem;
+        }
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+        header p {
+            font-size: 1.1rem;
+            color: #94a3b8;
+            margin-bottom: 1.5rem;
+        }
+        .btn {
+            display: inline-block;
+            background: var(--primary);
+            color: white;
+            padding: 0.6rem 1.5rem;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: background 0.3s;
+        }
+        .btn:hover {
+            background: #1d4ed8;
+        }
+        .container {
+            max-width: 1000px;
+            margin: auto;
+            padding: 2rem 1rem;
+        }
+        section {
+            background: white;
+            margin-bottom: 1.5rem;
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.05);
+        }
+        section h2 {
+            color: var(--primary);
+            margin-bottom: 1.2rem;
+            font-size: 1.5rem;
+            border-bottom: 2px solid #e2e8f0;
+            padding-bottom: 0.5rem;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+        }
+        .card {
+            background: var(--light);
+            padding: 1.2rem;
+            border-radius: 8px;
+            border-left: 4px solid var(--primary);
+        }
+        .card img {
+            width: 100%;
+            height: 160px;
+            object-fit: cover;
+            border-radius: 6px;
+            margin-bottom: 0.8rem;
+        }
+        .card h3 {
+            margin-bottom: 0.5rem;
+        }
+        .card p {
+            font-size: 0.95rem;
+            color: var(--gray);
+            margin-bottom: 1rem;
+        }
+        footer {
+            text-align: center;
+            padding: 1.5rem;
+            color: var(--gray);
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Rajkumar</h1>
+        <p>BCA Student | Developer | Creator</p>
+        <a href="#contact" class="btn">Contact Me</a>
+    </header>
+
+    <div class="container">
+        
+        <!-- About Me -->
+        <section>
+            <h2>About Me</h2>
+            <p>Hello! I am a BCA student at Chaudhary Charan Singh University. I am passionate about programming, software development, building tech projects, and content creation. This portfolio is designed to showcase my skills, projects, and academic journey.</p>
+        </section>
+
+        <!-- Technical Skills -->
+        <section>
+            <h2>Technical Skills</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>Programming Languages</h3>
+                    <p>Java, C Programming, Python</p>
+                </div>
+                <div class="card">
+                    <h3>Web Development</h3>
+                    <p>HTML5, CSS3, JavaScript</p>
+                </div>
+                <div class="card">
+                    <h3>Core Subjects</h3>
+                    <p>Computer Architecture, Discrete Mathematics, Data Structures</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section>
+            <h2>Projects & Videos</h2>
+            <div class="grid">
+                <div class="card">
+                    <!-- Project Image -->
+                    <img src="https://via.placeholder.com/400x200" alt="Project Image">
+                    <h3>Indian Bus Simulator / Gaming Project</h3>
+                    <p>A brief overview of my simulation project. I developed this using robust logic and creative design.</p>
+                    <a href="https://github.com/rajkumar-builds" class="btn" target="_blank">View GitHub Code</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certificates Section -->
+        <section>
+            <h2>Certificates & Achievements</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>Academic & Course Certificates</h3>
+                    <p>Collection of my academic certifications and technical course completions.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact">
+            <h2>Contact Me</h2>
+            <p>Feel free to reach out for internship opportunities, collaborations, or discussions:</p>
+            <p style="margin-top: 1rem;"><strong>Email:</strong> your.email@example.com</p>
+            <p><strong>GitHub:</strong> <a href="https://github.com/rajkumar-builds" target="_blank">github.com/rajkumar-builds</a></p>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Rajkumar. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
+
